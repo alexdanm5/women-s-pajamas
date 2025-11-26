@@ -1,0 +1,116 @@
+.card
+    position: relative
+    padding-top: 23px
+    padding-bottom: 20px
+    display: none
+    flex-direction: column
+    align-items: center
+    border-top: 1px solid #eae9e8
+    &__name
+        font-weight: 500
+        font-size: 20px
+        line-height: 100%
+        text-transform: uppercase
+        text-align: center
+        color: #0f303f
+    &__color
+        margin-top: 2px
+        font-weight: 300
+        font-size: 14px
+        text-transform: capitalize
+        text-align: center
+        color: #0f303f
+    &__price
+        margin-top: 10px
+        font-weight: 500
+        font-size: 14px
+        letter-spacing: 0.04em
+        text-transform: uppercase
+        text-align: center
+        color: #fd5454
+    &__box
+        position: relative
+        width: 375px
+        // overflow-x: hidden
+    &__slider
+        // display: flex
+        gap: 15px
+        padding-left: 15px
+    &__img
+        width: 290px
+        height: 390px
+        img
+            width: 100%
+    &__prev
+        display: flex
+        align-items: center
+        justify-content: center
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        left: 5px
+        width: 30px
+        height: 30px
+        border: 2px solid #0f303f
+        border-radius: 100%
+    &__next
+        display: flex
+        align-items: center
+        justify-content: center
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        right: 5px
+        width: 30px
+        height: 30px
+        border: 2px solid #0f303f
+        border-radius: 100%
+    &__des
+        margin-top: 45px
+        font-weight: 400
+        font-size: 12px
+        text-align: center
+        line-height: 170%
+        color: #0f303f
+    &__size
+        margin-top: 10px
+        display: flex
+        justify-content: center
+        gap: 10px
+        &__box
+            border: 1px solid #eae9e8
+            width: 35px
+            height: 35px
+            padding-top: 8px
+            font-weight: 400
+            font-size: 12px
+            text-align: center
+            line-height: 170%
+            text-transform: uppercase
+            color: #0f303f
+    &__choice
+        display: none
+        margin-top: 10px
+        font-weight: 400
+        font-size: 12px
+        line-height: 170%
+        text-align: center
+        color: #fd5454
+    &__tab
+        margin-top: 10px
+        font-weight: 400
+        font-size: 12px
+        line-height: 170%
+        text-decoration: underline
+        text-align: center
+        color: #0f303f
+    .close
+        position: absolute
+        top: 0
+        right: 10px
+.card-active
+    display: flex
+.card__size__box-active
+    border: 2px solid #fd5454
+.card__choice-active
+    display: block

@@ -1,0 +1,108 @@
+.order
+    position: relative
+    display: none
+    padding-bottom: 30px
+    &__head
+        padding-top: 20px
+        padding-bottom: 20px
+        border-top: 1px solid #eae9e8
+        border-bottom: 1px solid #eae9e8
+        font-weight: 500
+        font-size: 22px
+        line-height: 100%
+        letter-spacing: 0.03em
+        text-transform: uppercase
+        text-align: center
+        color: #0f303f
+.form
+    display: block
+    margin: 0 auto
+    width: 97%
+    border-left: 1px solid #eae9e8
+    border-right: 1px solid #eae9e8
+    &__wrapper
+        margin-top: 10px
+        margin-left: 10px
+        display: flex
+        gap: 25px
+        align-items: center
+    &__descr
+        width: 50%
+        display: flex
+        flex-direction: column
+    &__name
+        font-weight: 400
+        font-size: 18px
+        text-transform: uppercase
+        color: #0f303f
+    &__color
+        font-weight: 300
+        font-size: 16px
+        text-transform: capitalize
+        color: #0f303f
+    &__price
+        margin-top: 7px
+        font-weight: 700
+        font-size: 14px
+        letter-spacing: 0.04em
+        text-transform: uppercase
+        color: #fd5454
+    &__size
+        margin-top: 5px
+        border: 1px solid #eae9e8
+        width: 35px
+        height: 35px
+        padding-top: 8px
+        font-weight: 400
+        font-size: 12px
+        text-align: center
+        text-transform: uppercase
+        line-height: 170%
+        color: #0f303f
+    &__img
+        width: 140px
+        img
+            width: 100%
+    &__client
+        display: flex
+        flex-direction: column
+        margin-top: 35px
+        margin-left: 10px
+        gap: 25px
+    &__input
+        border: none
+        width: 250px
+        border-bottom: 1px solid #254a5a
+    &__subtitle
+        margin-top: 25px
+        font-weight: 400
+        font-size: 16px
+        text-transform: uppercase
+        text-align: center
+        color: #0f303f
+    &__shiping
+        display: flex
+        flex-direction: column
+        margin-top: 15px
+        margin-left: 10px
+        gap: 25px
+        &__input
+            border: none
+            width: 250px
+            border-bottom: 1px solid #254a5a
+    .btn-form
+        margin: 0 auto
+        margin-top: 40px
+
+    
+
+.order-active
+    display: block
+    .close
+        position: absolute
+        top: 0
+        right: 10px
+
+.error__message
+    font-size: 13px
+    color: red

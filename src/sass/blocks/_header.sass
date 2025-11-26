@@ -1,0 +1,61 @@
+.header
+    padding: 20px 15px
+    position: relative
+    z-index: 2
+    &__wrapper
+        display: flex
+        justify-content: space-between
+        align-items: center
+    &__logo
+        font-family: "Cormorant", serif
+        font-weight: 500
+        font-size: 20px
+    .humburger
+        display: flex
+        flex-direction: column
+        align-items: flex-end
+        gap: 7px
+        span
+            transition: 0.5s all
+            &:nth-child(1)
+                width: 20px
+                height: 2px
+                background-color: #0f303f
+            &:nth-child(2)
+                width: 10px
+                height: 2px
+                background-color: #0f303f
+    .humburger__active
+        span
+            &:nth-child(1)
+                transform: rotate(45deg) translate(6px, 0px)
+            &:nth-child(2)
+                transform: rotate(-45deg) translate(6px, 0px)
+                width: 20px
+    
+    .menu
+        display: none
+        position: absolute
+        top: 70px
+        left: 0
+        width: 100%
+        padding-top: 30px
+        padding-bottom: 70px
+        border-top: 1px solid #eae9e8
+        background-color: rgba(255, 255, 255, 0.9)
+        &__list
+            display: flex
+            flex-direction: column
+            align-items: center
+            list-style-type: none
+            padding: 0
+            margin-bottom: 0
+            gap: 50px
+        &__link
+            padding: 8px 30px
+            font-weight: 700
+            font-size: 16px
+            color: #0f303f
+            text-decoration: none
+    .menu__active
+        display: block
